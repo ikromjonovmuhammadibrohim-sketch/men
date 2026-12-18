@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foydalanuvchi profili — Admin Panel</title>
+    <script>
+        (function () {
+            var t = localStorage.getItem("theme") || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+            document.documentElement.setAttribute("data-theme", t);
+        })();
+    </script>
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/admin single.css">
+    <script src="https://kit.fontawesome.com/7caa328a34.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar_inner">
+            <a href="../html/admin.html" class="back_btn">← Admin panelga qaytish</a>
+            <button type="button" class="theme-toggle" aria-label="Rejimni almashtirish">
+                <span class="theme-toggle__icon">🌙</span>
+                <span class="theme-toggle__label">Tungi</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="single_wrap">
+        <img src="" alt="Foydalanuvchi rasmi" class="all_img">
+        <div class="all_body">
+            <button type="button" class="delete-btn" title="Foydalanuvchini o'chirish" aria-label="O'chirish">
+                <i class="fa-solid fa-trash"></i>
+            </button>
+            <h1 class="all_title">Yuklanmoqda...</h1>
+            <strong class="all_phone"></strong>
+            <p class="all_email"></p>
+            <p class="all_gander"></p>
+
+            <iframe class="loacion__src" width="100%" height="300" style="border:0;" loading="lazy" src=""></iframe>
+        </div>
+    </main>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/admin single.js" defer></script>
+</body>
+</html>

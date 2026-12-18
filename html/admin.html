@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel — Mi Store</title>
+    <script>
+        (function () {
+            var t = localStorage.getItem("theme") || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+            document.documentElement.setAttribute("data-theme", t);
+        })();
+    </script>
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+    <header class="admin_header">
+        <div class="admin_header_inner">
+            <div class="admin_title_group">
+                <h1>Admin panel</h1>
+                <span class="user_count" id="userCount">Yuklanmoqda...</span>
+            </div>
+
+            <div class="admin_controls">
+                <div class="search_wrap">
+                    <span class="search_icon" aria-hidden="true">🔍</span>
+                    <input
+                        type="text"
+                        class="admin_search"
+                        id="adminSearch"
+                        placeholder="Ism, email yoki telefon bo'yicha qidiring..."
+                        autocomplete="off"
+                    >
+                    <button type="button" class="search_clear" id="clearSearch" aria-label="Qidiruvni tozalash" hidden>✕</button>
+                </div>
+
+                <select id="genderFilter" class="gender_select" aria-label="Jins bo'yicha filtrlash">
+                    <option value="">Barcha foydalanuvchilar</option>
+                    <option value="male">Erkaklar (Male)</option>
+                    <option value="female">Ayollar (Female)</option>
+                </select>
+
+                <button type="button" class="theme-toggle" aria-label="Rejimni almashtirish">
+                    <span class="theme-toggle__icon">🌙</span>
+                    <span class="theme-toggle__label">Tungi</span>
+                </button>
+
+                <a href="../html/index.html" class="store_link">Do'kon</a>
+                <button type="button" class="admin_logout" id="adminLogout">Chiqish</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="admin_main">
+        <div class="container"></div>
+    </main>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/admin.js"></script>
+</body>
+</html>

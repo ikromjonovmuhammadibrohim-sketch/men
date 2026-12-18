@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tizimga kirish — Mi Store</title>
+    <script>
+        (function () {
+            var t = localStorage.getItem("theme") || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+            document.documentElement.setAttribute("data-theme", t);
+        })();
+    </script>
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+    <div class="login_topbar">
+        <button type="button" class="theme-toggle" aria-label="Rejimni almashtirish">
+            <span class="theme-toggle__icon">🌙</span>
+            <span class="theme-toggle__label">Tungi</span>
+        </button>
+    </div>
+
+    <form action="#" class="login">
+        <div class="login_header">
+            <div class="login_badge">Mi</div>
+            <h1>Tizimga kirish</h1>
+            <p class="login_subtitle">Hisobingizga kirish uchun ma'lumotlarni kiriting</p>
+        </div>
+
+        <label class="field">
+            <span class="field_label">Foydalanuvchi nomi</span>
+            <input type="text" class="login_username" placeholder="Ismingizni kiriting" required>
+        </label>
+
+        <label class="field">
+            <span class="field_label">Parol</span>
+            <div class="password_wrap">
+                <input type="password" class="login_password" placeholder="Parolingizni kiriting" required>
+                <button type="button" class="toggle_pass" aria-label="Parolni ko'rsatish">👁️</button>
+            </div>
+        </label>
+
+        <button type="submit" class="login_btn">Tizimga kirish</button>
+    </form>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/login.js"></script>
+</body>
+</html>

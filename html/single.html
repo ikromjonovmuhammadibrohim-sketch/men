@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahsulot haqida — Mi Store</title>
+    <script>
+        (function () {
+            var t = localStorage.getItem("theme") || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+            document.documentElement.setAttribute("data-theme", t);
+        })();
+    </script>
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/siyngle.css">
+    <script src="https://kit.fontawesome.com/7caa328a34.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar_inner">
+            <a href="./index.html" class="back_btn">← Orqaga</a>
+            <span class="topbar_brand">Mi Store</span>
+            <button type="button" class="theme-toggle" aria-label="Rejimni almashtirish">
+                <span class="theme-toggle__icon">🌙</span>
+                <span class="theme-toggle__label">Tungi</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="page_wrap">
+        <section class="single">
+            <div class="single_media">
+                <img src="" alt="Mahsulot rasmi" class="singe_img">
+            </div>
+            <div class="single_info">
+                <div class="single_badges">
+                    <span class="single_cat">Mahsulot</span>
+                    <span class="single_rating">⭐ —</span>
+                </div>
+                <h1 class="single_title">Yuklanmoqda...</h1>
+                <strong class="_single_price"></strong>
+                <p class="single_tarif"></p>
+            </div>
+        </section>
+
+        <section class="comments_section">
+            <h2 class="comment_titile">Izohlar</h2>
+            <div class="form">
+                <input type="text" class="add_comment" placeholder="Fikr bildiring...">
+                <div class="btn_coment">
+                    <button type="button" class="btn_cancel">Bekor qilish</button>
+                    <button type="button" class="btn_add-cooment">Fikr bildirish</button>
+                </div>
+            </div>
+            <div class="coment_div"></div>
+        </section>
+    </main>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/siyngle.js"></script>
+</body>
+</html>

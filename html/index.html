@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Store — Mahsulotlar</title>
+    <script>
+        (function () {
+            var t = localStorage.getItem("theme") || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+            document.documentElement.setAttribute("data-theme", t);
+        })();
+    </script>
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header_inner">
+            <a href="./index.html" class="brand">
+                <span class="brand_logo">Mi</span>
+                <span class="brand_name">Store</span>
+            </a>
+
+            <div class="search_wrap">
+                <span class="search_icon" aria-hidden="true">🔍</span>
+                <input type="text" placeholder="Mahsulotlarni qidiring..." class="search">
+            </div>
+
+            <div class="header_actions">
+                <select name="sort" id="select" aria-label="Narx bo'yicha saralash">
+                    <option value="">Narx bo'yicha tanlang</option>
+                    <option value="desc">Qimmatroq</option>
+                    <option value="asc">Arzonroq</option>
+                </select>
+
+                <button type="button" class="theme-toggle" aria-label="Rejimni almashtirish">
+                    <span class="theme-toggle__icon">🌙</span>
+                    <span class="theme-toggle__label">Tungi</span>
+                </button>
+
+                <a href="../html/admin.html" class="admin_btn">Admin Panel</a>
+
+                <button type="button" class="sign">kirish</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main_content">
+        <div id="contaner"></div>
+    </main>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/index.js"></script>
+</body>
+</html>
